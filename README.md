@@ -1,17 +1,20 @@
 # ❤️ Heartven
 
-## Mission
+> Empowering students through technology, support, and meaningful human connection.
 
-Build the world's most trusted digital ecosystem where students can find support, meaningful human connection, and the tools to thrive emotionally and academically.
+## 🚀 Status
+🟡 Early Development
 
-## Founder
-
+## 👨‍💻 Founder
 Kalp Garg
 
-## Started
+## 🎯 Vision
+To build a platform that helps students with emotional well-being, guidance, and community.
 
+## 🛠 Tech Stack
+- Python (Learning)
+- Git & GitHub
+- Notion
+
+## 📅 Started
 23 July 2026
-
-## Status
-
-🚧 In Development

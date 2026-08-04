@@ -1,20 +1,45 @@
 # ❤️ Heartven
 
-> Empowering students through technology, support, and meaningful human connection.
+Heartven is an adaptive AI study planner designed to help students balance academics, stress, extracurricular activities, and personal life.
+
+## 🎯 Goal
+
+To investigate how adaptive planning can reduce stress and improve academic growth in students.
+
+## ✨ Features
+
+- Adaptive timetable generation
+- Mood and stress tracking
+- Study analytics and graphs
+- Reward system
+- Dynamic study blocks
+- Exam prioritization
+- Progress tracking
+
+## 🧠 How it works
+
+Heartven creates a personalized timetable based on:
+
+- Mood
+- Stress level
+- Sleep hours
+- Academic priorities
+- Extracurricular activities
+- Study consistency
+
+The AI adapts the schedule every day to create a balance between productivity and well-being.
+
+## 🔬 Research Question
+
+Can adaptive planning reduce stress and improve academic performance compared to a fixed timetable?
+
+## 🛠️ Tech Stack
+
+- Python
+- C++
+- HTML
+- GitHub
 
 ## 🚀 Status
-🟡 Early Development
 
-## 👨‍💻 Founder
-Kalp Garg
-
-## 🎯 Vision
-To build a platform that helps students with emotional well-being, guidance, and community.
-
-## 🛠 Tech Stack
-- Python (Learning)
-- Git & GitHub
-- Notion
-
-## 📅 Started
-23 July 2026
+Currently in the research and prototype stage for IRIS 2026.
